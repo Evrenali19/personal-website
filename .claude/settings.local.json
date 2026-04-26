@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(sed -n '62,66p' src/components/About.tsx)",
+      "Bash(sed -n '77,82p' src/components/Certificates.tsx)",
+      "Bash(sed -n '68,82p' src/components/Contact.tsx)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000)"
+    ]
+  }
+}
